@@ -6,7 +6,7 @@
     "All queries (summary, single queries with their parameters)" : "Alla frågor (sammanfattning, enskilda frågor med deras parametrar)",
     "All events (summary, single events)" : "Alla händelser (sammanfattning, enskilda händelser)",
     "Everything (summary, single queries with their parameters and events)" : "Allt (sammanfattning, enskilda frågor med deras parametrar och händelser)",
-    "Enabling this ownCloud diagnostic module will result in collecting data about all queries and events in the system per request." : "Om den här diagnostikmodulen för ownCloud aktiveras samlas data om alla frågor och händelser i systemet in för varje begäran.",
+    "Enabling this ownCloud diagnostic module will result in collecting data about all queries and events in the system per request." : "När den här diagnostikmodulen för ownCloud aktiveras samlas data om alla frågor och händelser i systemet in för varje begäran.",
     "Collect data only after authentication of users:" : "Samla endast in data efter att användare har autentiserats:",
     "Please specify full user name for best search performance" : "Vänligen specificera hela användarnamnet för bästa sökprestanda",
     "Allow collecting data for all requests in debug mode (all users, unauthenticated requests)" : "Tillåt insamling av data för alla begäranden i felsökningsläge (alla användare, oautentiserade begäranden)",
