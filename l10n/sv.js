@@ -20,6 +20,6 @@ OC.L10N.register(
     "Clean logfile" : "Rensa loggfil",
     "Log file is located by default in ./data/diagnostic.log" : "Loggfilen finns som standard i ./data/diagnostic.log ",
     "The logfile is empty!" : "Loggfilen är tom!",
-    "The logfile is bigger than 100 MB. Downloading it may take some time!" : "Logfilen är större än 100 MB. Nerladdningen kan ta en stund!"
+    "The logfile is bigger than 100 MB. Downloading it may take some time!" : "Loggfilen är större än 100 MB. Hämtningen kan ta en stund!"
 },
 "nplurals=2; plural=(n != 1);");
